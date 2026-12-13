@@ -24,7 +24,8 @@
     "/features/tags",
     "/features/tasks",
     "/features/templates",
-    "/features/workspaces"
+    "/features/workspaces",
+    "/links"
   ],
   "opaqueNamespaces": []
 }
